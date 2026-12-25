@@ -1,4 +1,4 @@
-#include <stdio.h>
+//#include <stdio.h>
 
 //int main()
 /*{
@@ -39,8 +39,8 @@ int main()*/
 }*/
 
 // CHECKING RANGE OF CHARACTER (UNSIGNED)
-#include <limits.h>
-int main()
+/*#include <limits.h>
+int main()*/
 /*{
     unsigned char var1 = 0;
     unsigned char var2 = UCHAR_MAX;
