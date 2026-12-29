@@ -27,6 +27,12 @@ int main()
         else
             printf(" Error: Division by zero is not allowed.\n");
         break;
+        case '%':
+        if (b != 0)
+            printf(" Result: %d %% %d = %d \n", a, b, a % b);
+        else
+            printf(" Error: Division by zero is not allowed.\n");
+        break;
     default:            
         printf(" Error: Invalid operator.\n");
         break;
