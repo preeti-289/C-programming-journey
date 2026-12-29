@@ -29,7 +29,7 @@ int main()
         break;
         case '%':
         if (b != 0)
-            printf(" Result: %d %% %d = %d \n", a, b, a % b);
+            printf(" Result: %d %% %d = %d \n", a, b, a % b); // Use %% to print the % symbol otherwise it will be treated as a format specifier
         else
             printf(" Error: Division by zero is not allowed.\n");
         break;
