@@ -46,5 +46,18 @@ if (h <= j)
 }
 
 // Demonstrating the use of logical operators (&&, ||, !)
+int k = 5, l = 10, m = 15;
+if ( k == 5 && k != 6 && k <= 56 && k > 4 ) //AND operator makes sure that all the conditions are true 
+{
+    printf(" Welcome to this beautiful world of operators\n");  
+}
+if ( l == 10 || l != 11 || l >= 9 || l < 12 ) //OR operator makes sure that at least one of the conditions is true
+{
+    printf(" Ssup ding dong\n");
+}
+if ( !(m == 16 ))//NOT operator negates the condition i.e. if the condition is true, it becomes false and vice versa
+{
+    printf("lodi dodi , we like to party\n\n");
+}
 return 0;
 }
