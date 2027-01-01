@@ -88,6 +88,12 @@ printf("q >> 1 = %d\n", q >> 1);
 p = p ^ q;
 q = p ^ q;
 p = p ^ q;
-printf("By xor we get, p = %d, q = %d\n", p, q); // Displaying the swapped values of 'p' and 'q'.
+printf("By xor we get, p = %d, q = %d\n\n", p, q); // Displaying the swapped values of 'p' and 'q' using the XOR operator.
+
+// Conditional operator (?:) demonstration
+int var = 75, var1 = 50;
+int result;
+result = sizeof(var) ? ( var1 > 25 ? (( var == 75 ) ? 'B' : 0) : 0) : 0;
+printf("%d\n", result);
 return 0;   
 }
