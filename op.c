@@ -59,5 +59,20 @@ if ( !(m == 16 )) //NOT operator negates the condition i.e. if the condition is 
 {
     printf("lodi dodi , we like to party\n\n");
 }
+
+// Short circuit evaluation of AND operator
+int n = 5, o = 10;
+if ( n != 5 && o++ )
+{
+    printf("This will not be printed\n");
+}
+printf("o = %d\n", o); // The value of 'o' will not be incremented because the first condition is false, so the second condition will not be evaluated due to short circuit evaluation of AND operator.
+
+// Short circuit evaluation of OR operator
+if ( n == 5 || o++ )
+{
+    printf(" Condition met!\n");
+}
+printf("o = %d\n", o); // The value of 'o' will not be incremented because the first condition is true, so the second condition will not be evaluated due to short circuit evaluation of OR operator.
 return 0;
 }
