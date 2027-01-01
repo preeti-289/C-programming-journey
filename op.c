@@ -74,5 +74,14 @@ if ( n == 5 || o++ )
     printf(" Condition met!\n");
 }
 printf("o = %d\n", o); // The value of 'o' will not be incremented because the first condition is true, so the second condition will not be evaluated due to short circuit evaluation of OR operator.
-return 0;
+
+// Demonstrating the use of bitwise operators (&, |, ^, ~, <<, >>) i.e. AND, OR, XOR, NOT, left shift and right shift operators
+int p = 7, q = 12;
+printf("p & q = %d\n", p & q);
+printf("p | q = %d\n", p | q);
+printf("p ^ q = %d\n", p ^ q);
+printf("~p = %d\n", ~p);
+printf("p << 2 = %d\n", p << 2);
+printf("q >> 1 = %d\n", q >> 1); 
+return 0;   
 }
